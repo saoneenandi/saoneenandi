@@ -18,7 +18,7 @@ I bridge the gap between abstract mathematical theory and scalable computational
 
 ---
 
-## 🔬 Research & Focus
+## 🔬 Specialization & Learning
 
 - 🔭 **Current Project:** Investigating optimization techniques and error analysis for Physics-Informed Neural Networks (PINNs) applied to first-order Ordinary Differential Equations (ODEs).
 - 🌱 **Deepening Knowledge:** Advanced numerical methods for PDEs, generalization bounds in deep learning, and functional analysis.
