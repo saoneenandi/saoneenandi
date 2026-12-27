@@ -23,20 +23,18 @@ Mathematics & Computing Undergraduate · Birla Institute of Technology, Mesra
 * **PINNs for ODEs:** Comparing residual decay against true solution error, stiffness sensitivity, and curvature along training trajectories.
 * **Coursework & Reading:** Numerical methods for PDEs, functional analysis, and optimization in deep networks.
 
-<details> <summary><b>Foundations & Stack</b></summary>
+<details>
+<summary><b>Foundations &amp; Stack</b></summary>
 
-* **Math:** Linear algebra · Vector calculus · ODEs & PDEs · Probability & statistics · Optimization · Functional analysis
-* **Languages & Libraries:** Python · C++ · PyTorch · TensorFlow · NumPy · SciPy
+* **Math:** Linear algebra · Vector calculus · ODEs &amp; PDEs · Probability &amp; statistics · Optimization · Functional analysis
+* **Languages &amp; Libraries:** Python · C++ · PyTorch · TensorFlow · NumPy · SciPy
 * **Environment:** Git · Linux · Jupyter · VS Code
 
 </details>
 
-<details> <summary><b>Correspondence</b></summary>
+<details>
+<summary><b>Correspondence</b></summary>
 
-Academic collaborations, inquiries, and notes: `saonee.nandi@gmail.com`.
+Academic collaborations, research inquiries, and internship notes: `saonee.nandi@gmail.com`.
 
 </details>
-
----
-
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=saoneenandi&show_icons=true&theme=graywhite&hide_border=true" alt="GitHub Stats" width="48%" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saoneenandi&layout=compact&theme=graywhite&hide_border=true" alt="Top Languages" width="48%" /> </p>
