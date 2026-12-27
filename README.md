@@ -1,59 +1,42 @@
-# Hi, I'm Saonee Nandi 👋
+# Saonee Nandi
 
-**Mathematics & Computing Undergraduate** | *Birla Institute of Technology, Mesra*  
-📍 Ranchi, India · 📧 [imh10006.25@bitmesra.ac.in](mailto:imh10006.25@bitmesra.ac.in) · 🔗 [LinkedIn](https://www.linkedin.com/in/saonee-nandi/) · 🐙 [GitHub](https://github.com/saoneenandi)
+Mathematics & Computing Undergraduate · Birla Institute of Technology, Mesra
 
-> *"Understanding **why** numerical and learning algorithms succeed or fail—conditioning, stability, and optimization dynamics—not only how well they score."*
+[saonee.nandi@gmail.com](mailto:saonee.nandi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/saonee-nandi/) · [GitHub](https://github.com/saoneenandi)
+
+> Studying how conditioning, stability, and optimization dynamics govern numerical solvers and learning systems.
 
 ---
 
-## Research Areas
+### Research Matrix
 
-| Pillar | Specific Focus |
+| Domain | Core Problems |
 | :--- | :--- |
-| **Numerical Analysis** | Error bounds, stability, stiffness, and discretization trade-offs |
-| **Scientific Computing** | Reliable ODE/PDE solvers, step-size control, and scalable computation |
-| **Scientific Machine Learning (SciML)** | Physics-Informed Neural Networks (PINNs), residual vs. solution error diagnostics |
-| **ML Theory & Optimization** | Convergence rates, loss-landscape geometry, generalization, and interpretability |
-| **Mathematical Modeling** | Formulating continuum and stochastic systems for numerical study |
+| **Numerical Analysis** | Error bounds, stability regions, stiffness, discretization trade-offs |
+| **Scientific Computing** | ODE/PDE integration, step-size control, conditioning, runtime scaling |
+| **SciML** | PINNs, residual vs. solution error diagnostics, hybrid solvers |
+| **ML Theory** | Convergence rates, loss-landscape geometry, generalization, interpretability |
+| **Mathematical Modeling** | Continuum and stochastic formulations for reproducible computation |
 
----
+### Active Threads
 
-## Current Work & Study
+* **PINNs for ODEs:** Comparing residual decay against true solution error, stiffness sensitivity, and curvature along training trajectories.
+* **Coursework & Reading:** Numerical methods for PDEs, functional analysis, and optimization in deep networks.
 
-- **PINNs for ODEs (ongoing):** Studying optimization dynamics, loss-landscape curvature, stiffness sensitivity, and numerical error relative to classical solvers.
-- **Coursework & reading:** Numerical methods for PDEs, functional analysis, and optimization theory for deep learning.
+<details> <summary><b>Foundations & Stack</b></summary>
 
----
+* **Math:** Linear algebra · Vector calculus · ODEs & PDEs · Probability & statistics · Optimization · Functional analysis
+* **Languages & Libraries:** Python · C++ · PyTorch · TensorFlow · NumPy · SciPy
+* **Environment:** Git · Linux · Jupyter · VS Code
 
-## Foundations & Toolkit
+</details>
 
-**Mathematics:** `Linear Algebra` · `Vector Calculus` · `ODEs & PDEs` · `Probability & Statistics` · `Optimization` · `Functional Analysis`
+<details> <summary><b>Correspondence</b></summary>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-<details>
-<summary><b>Correspondence</b></summary>
-<br>
-
-Open to research collaborations, academic discussions, and internships in numerical analysis, scientific computing, SciML, ML theory, and mathematical modeling: `imh10006.25@bitmesra.ac.in`.
+Academic collaborations, inquiries, and notes: `saonee.nandi@gmail.com`.
 
 </details>
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saoneenandi&show_icons=true&theme=nord&hide_border=true" alt="Saonee's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saoneenandi&layout=compact&theme=nord&hide_border=true" alt="Most Used Languages" width="48%" />
-</div>
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=saoneenandi&show_icons=true&theme=graywhite&hide_border=true" alt="GitHub Stats" width="48%" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saoneenandi&layout=compact&theme=graywhite&hide_border=true" alt="Top Languages" width="48%" /> </p>
